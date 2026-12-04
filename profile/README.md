@@ -44,4 +44,8 @@ We favor practical systems that continue working under real-world operational pr
 ## Ownership
 
 **Tillerstead LLC**
-Founded and operated by Devon Tyler Barber.
+Founded and operated by [Devon Tyler Barber](https://github.com/devontyler).
+
+Tillerstead owns its trade website and project records. Evident Technologies LLC provides technology support for the website. The FORGE portfolio shows how a tile layout request moves from the showroom to a measurement check.
+
+[Evident Technologies on GitHub](https://github.com/evident-technologies) · [See the contractor workflow](https://evidtech.com/forge/client-previews/)
